@@ -1,0 +1,20 @@
+[project]
+name = "kb-agent"
+version = "1.0.0"
+description = "AI-агент з базою знань Obsidian і векторним індексом Chroma (Nom Nom Save)"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5,<1.6",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "python-frontmatter>=1.0.0",
+    "tokenizers>=0.21,<1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
